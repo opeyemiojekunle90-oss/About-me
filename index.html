@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <style>
+        body{
+            background-color: lightblue;
+        }
+        .nav{
+          display: flex;
+            border:1px solid;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+        }
+        .skills{
+            border: 1px solid;
+            padding: 3px;
+                        box-sizing: border-box;
+        }
+        
+        .fav{
+            border: 1px solid; 
+            padding: 3px;
+            box-sizing: border-box;
+        }
+        .imgs{
+            display: flex;
+            border: 1px solid;
+            flex-direction:row;
+            gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      
+         .contact{
+            border: solid 1px;
+            display: flex;
+            justify-content: center;
+         }
+               .text{
+            display: grid;
+            grid-template-rows:auto auto;
+            gap: 5px;
+         } 
+    @media(min-width:320px) {
+      img{
+        min-width: 31vw;
+      } 
+      .text{
+            display: grid;
+            grid-template-rows: auto auto;
+            gap: 5px;
+         } 
+        .nav{
+            flex-direction: column;
+        }
+        .skills{
+          max-height: 28vh;
+        }
+    }
+
+          @media(min-width:425px) {
+      .nav{
+                    flex-direction: row;
+      }
+      .img{
+
+        max-width: 11vw;
+      }
+      }
+      
+      @media(min-width:1024px) {
+          .text{
+            display: grid;
+            grid-template-rows:auto auto;
+         } 
+         .imgs{
+          max-width: 45vw;
+         }
+      }  
+    </style>
+    </head>
+  <body>
+
+    <nav class="nav">
+        <h1>About Me!</h1>
+         <a href="">favourites</a>
+         <a href="">skills  and attuributes</a>
+        <a href="">pictures</a>
+         <a href="">contact</a>
+    </nav>
+<section class="text">
+    <div class="fav">
+    <h3>My favourites</h3>
+    <p>my favourite food is pizza my favourite game gd <br> 
+    (geometry dash) my favourite subject is science <br> 
+    my favourite board game is chess and my favourie season is <br>
+    summer and attum.</p>
+    </div>
+    <div class="skills">
+        <h3>my skills and atturbuites</h3>
+        <p>I am a very good at maths,sience and etc.
+            <br>
+            I'm a brillant coder also  i'm ok at chess 
+            <br>
+             and other board ganes while i'm a brillant 
+             <br>
+              lisnter and a great hard worker.
+        </p>
+    </div>
+</section>
+    <div class="imgs"> 
+        <img class="summer" src="https://marketplace.canva.com/EAGLuNjp8Tw/2/0/800w/canva-yellow-and-blue-illustrative-summer-activity-presentation-msg3wH6Lzec.jpg" alt="">
+        <img src="https://img.freepik.com/premium-photo/hard-working-man-labour-day-abstract-design_889761-1626.jpg?w=2000" alt="">
+        <img src="https://www.bing.com/th/id/OIP.5DY4icCSOxuedbFYjnzfhwHaHa?w=193&h=193&c=8&rs=1&qlt=90&r=0&o=6&dpr=1.5&pid=ImgAns&rm=2" alt="">
+    </div>
+    <section class="contact">
+      <p>If you want contact us for any reson call 2345 0987
+        4236 also here our social media things <a href="">whatsap</a>
+        <a href="">facebook </a>  </p>  
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+</html>
